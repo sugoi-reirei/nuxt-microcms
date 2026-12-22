@@ -1,0 +1,8 @@
+# Netlifyでの公開設定（Netlifyの管理画面の設定より優先される）
+[build]
+  command = "npm run generate"
+  # Netlify上では .output/public ではなく dist に書き出される
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "26"
